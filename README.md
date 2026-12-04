@@ -19,7 +19,7 @@
 - ⚡ Building with **Java, Spring Boot, Python, FastAPI, MongoDB, AWS**
 - 🌐 Exploring **System Design, Microservices, Event-Driven Architecture, and Generative AI**
 - 🏆 AWS Certified Developer Associate, RHCSA, CCNA
-- 📫 Reach me: [Email](mailto:bobbyd9676@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bobbydevarapu/)
+- 📫 Reach me: [Email](mailto:bobbydevarapu01@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bobbydevarapu/)
 
 ---
 
@@ -38,11 +38,11 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" width="42" />
   </a>
 
-  <a href="https://www.hackerrank.com/profile/bobbyd9676">
+  <a href="https://www.hackerrank.com/profile/bobbydevarapu">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" width="42" />
   </a>
 
-  <a href="https://www.geeksforgeeks.org/user/bobbydz1hq/">
+  <a href="https://www.geeksforgeeks.org/user/bobbydevarapu01/">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" width="42" />
   </a>
 
