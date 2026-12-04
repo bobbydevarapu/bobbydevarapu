@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Gitbanner.png" alt="Profile Banner" />
+  <img src="TUF_Banner.png" alt="Profile Banner" />
 </p>
 
 
