@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 468" width="800" height="468" role="img" aria-label="Internships">
+<title>Internships</title>
+<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#11182a"/><stop offset="1" stop-color="#171023"/></linearGradient></defs>
+<style>
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.heading{font-size:24px;font-weight:700;fill:#f4f6ff}
+.meta{font-size:17px;font-weight:550;fill:#aebcdb}
+.body{font-size:19px;fill:#dde5f7}
+</style>
+<rect x="1" y="1" width="798" height="146" rx="17" fill="url(#panel)" stroke="#454462"/><path d="M3 24v100" stroke="#79daff" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(24 24)"><rect width="48" height="48" rx="12" fill="#79daff" fill-opacity=".09" stroke="#79daff" stroke-opacity=".29"/><g transform="translate(12 12)" fill="none" stroke="#79daff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6m6-12 6 6-6 6"/></g></g>
+<text x="90" y="43" class="heading">Java Developer Intern</text>
+<text x="90" y="70" class="meta">Maincrafts Technology · Sep 2026–Present · Remote</text>
+<text x="90" y="106" class="body">Built a Spring Boot webhook API with three REST endpoints.</text>
+<text x="90" y="131" class="body">Persisted event records in MySQL with Spring Data JPA.</text>
+<rect x="1" y="161" width="798" height="146" rx="17" fill="url(#panel)" stroke="#454462"/><path d="M3 184v100" stroke="#c4a6ff" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(24 184)"><rect width="48" height="48" rx="12" fill="#c4a6ff" fill-opacity=".09" stroke="#c4a6ff" stroke-opacity=".29"/><g transform="translate(12 12)" fill="none" stroke="#c4a6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><path d="M8 6h8a3 3 0 0 1 3 3v6M5 9v6a3 3 0 0 0 3 3h8"/></g></g>
+<text x="90" y="203" class="heading">Generative AI Intern</text>
+<text x="90" y="230" class="meta">SmartBridge Educational Services · May–Jul 2025 · Remote</text>
+<text x="90" y="266" class="body">Processed 50,000+ records with Python pipelines on IBM Cloud.</text>
+<text x="90" y="291" class="body">Dataset validation lifted baseline model performance by 18%.</text>
+<rect x="1" y="321" width="798" height="146" rx="17" fill="url(#panel)" stroke="#454462"/><path d="M3 344v100" stroke="#ffa5d3" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(24 344)"><rect width="48" height="48" rx="12" fill="#ffa5d3" fill-opacity=".09" stroke="#ffa5d3" stroke-opacity=".29"/><g transform="translate(12 12)" fill="none" stroke="#ffa5d3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h12a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1A3.5 3.5 0 1 0 6 18Z"/></g></g>
+<text x="90" y="363" class="heading">AWS Development Intern</text>
+<text x="90" y="390" class="meta">Technical Hub · Jun 2024–Jun 2025 · Surampalem</text>
+<text x="90" y="426" class="body">Managed AWS infrastructure and monitoring for 5+ test apps.</text>
+<text x="90" y="451" class="body">Python and Bash automation cut manual Linux setup effort by 25%.</text>
+</svg>
