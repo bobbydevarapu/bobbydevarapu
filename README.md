@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bobbyd.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/bobbydevarapu/bobbydevarapu/e6d3bf680b5b6a0068ab42ebf6f1387203409f53/assets/profile-banner.svg" alt="Bobby Devarapu · Backend Engineer · bobbydevarapu01@gmail.com" /></a>
+  <a href="https://bobbyd.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/bobbydevarapu/bobbydevarapu/e6d3bf680b5b6a0068ab42ebf6f1387203409f53/assets/profile-banner.svg" alt="Bobby Devarapu · SWE | Backend Engineer · bobbydevarapu01@gmail.com" /></a>
 </p>
 
 <p align="center">
