@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/bobbydevarapu/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-185B9D?style=for-the-badge" /></a>
 </p>
 
-**Open to entry-level software engineering roles.**
+<p align="center"><strong>Open to entry-level software engineering roles.</strong></p>
 
 ## Selected projects
 
