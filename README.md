@@ -88,3 +88,11 @@
 [![HackerRank 5 stars in Java and C++](https://img.shields.io/badge/HackerRank-5%20stars%20in%20Java%20and%20C%2B%2B-186044?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/bobbydevarapu)
 [![CodeChef](https://img.shields.io/badge/CodeChef-674337?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/bbydevarapu)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-216543?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/bobbydevarapu01/)
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bobbydevarapu/bobbydevarapu/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bobbydevarapu/bobbydevarapu/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/bobbydevarapu/bobbydevarapu/output/github-snake.svg" alt="Animated snake moving across Bobby Devarapu’s GitHub contribution calendar" width="100%" />
+</picture>
