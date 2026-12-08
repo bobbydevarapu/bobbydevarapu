@@ -42,27 +42,26 @@
 
 ## Internships
 
-![Java, Generative AI, and AWS internships with dates and outcomes](assets/internships.svg)
-
-<details>
-<summary>Internships details</summary>
-
 ### Java Developer Intern · Maincrafts Technology
+
 *Sep 2026 – Present · Remote*
 
-Built a webhook event API with Spring Boot and integrated Spring Data JPA for persistence.
+- Built three Spring Boot REST endpoints to create, retrieve, and list webhook events.
+- Stored webhook events in MySQL using Spring Data JPA.
 
 ### Generative AI Intern · SmartBridge Educational Services
+
 *May – Jul 2025 · Remote*
 
-Built Python pipelines on IBM Cloud that processed 50,000+ records. Dataset validation and preprocessing improved baseline model performance by 18%.
+- Built Python pipelines on IBM Cloud to process **50,000+ records**.
+- Improved baseline model performance by **18%** through dataset validation and preprocessing.
 
 ### AWS Development Intern · Technical Hub
+
 *Jun 2024 – Jun 2025 · Surampalem*
 
-Managed AWS infrastructure for 5+ test applications, configured CloudWatch monitoring, and cut manual Linux setup effort by 25% with Python and Bash automation.
-
-</details>
+- Managed AWS infrastructure and configured CloudWatch monitoring for **5+ test applications**.
+- Reduced manual Linux setup effort by **25%** with Python and Bash automation.
 
 ## Toolkit
 
