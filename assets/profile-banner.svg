@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
 <title id="title">Bobby Devarapu</title>
-<desc id="desc">Backend engineering and AWS cloud. A cyan and pink signal travels across the banner.</desc>
+<desc id="desc">SWE | Backend Engineer | AWS Cloud Engineer. Contact Bobby at bobbydevarapu01@gmail.com.</desc>
 <defs>
   <linearGradient id="neon"><stop stop-color="#00c9ff"/><stop offset=".52" stop-color="#7753ff"/><stop offset="1" stop-color="#ff278f"/></linearGradient>
   <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#070b16"/><stop offset=".62" stop-color="#060610"/><stop offset="1" stop-color="#1c0d27"/></linearGradient>
@@ -9,17 +9,17 @@
 <rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#background)" stroke="#453656"/>
 <path d="M22 24H322V314H22Z" fill="url(#dots)"/>
 <g fill="none" stroke="url(#neon)" stroke-linecap="round">
-  <path d="M2 113H146V25" stroke-width="3" opacity=".85"/>
+  <path d="M2 113H96V25" stroke-width="3" opacity=".85"/>
   <path d="M1012 3Q1038 138 1198 144M1197 89l-86 86 86 86" stroke-width="3" opacity=".8"/>
   <path d="M126 233H906" stroke-width="4"/>
 </g>
 <text x="126" y="151" fill="#f9faff" font-family="system-ui, sans-serif" font-weight="800" font-size="74">BOBBY DEVARAPU</text>
-<text x="130" y="201" fill="#d1dbf2" font-family="system-ui, sans-serif" font-size="30" letter-spacing="1">Backend Engineering · AWS Cloud</text>
-<text x="130" y="280" fill="#a7b8d8" font-family="system-ui, sans-serif" font-size="22">Java / Spring Boot</text>
-<circle cx="342" cy="272" r="3" fill="#7753ff"/>
-<text x="365" y="280" fill="#a7b8d8" font-family="system-ui, sans-serif" font-size="22">Python / FastAPI</text>
-<circle cx="568" cy="272" r="3" fill="#ff278f"/>
-<text x="590" y="280" fill="#a7b8d8" font-family="system-ui, sans-serif" font-size="22">Kakinada, India</text>
+<text x="130" y="201" fill="#d1dbf2" font-family="system-ui, sans-serif" font-size="29" letter-spacing=".45">SWE  |  Backend Engineer  |  AWS Cloud Engineer</text>
+<g fill="none" stroke="#a7b8d8" stroke-width="1.7" stroke-linejoin="round">
+  <rect x="130" y="262" width="23" height="16" rx="2"/>
+  <path d="m131 264 10.5 8 10.5-8"/>
+</g>
+<text x="168" y="278" fill="#d1dbf2" font-family="system-ui, sans-serif" font-size="21">bobbydevarapu01@gmail.com</text>
 <style>
 @media (prefers-reduced-motion: reduce) { .signal { display: none; } }
 </style>
