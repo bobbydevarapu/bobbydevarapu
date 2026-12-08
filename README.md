@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bobbyd.vercel.app/"><img width="100%" src="assets/profile-banner.svg" alt="Bobby Devarapu · SWE | Backend Engineer | AWS Cloud Engineer · bobbydevarapu01@gmail.com" /></a>
+  <a href="https://bobbyd.vercel.app/"><img width="100%" src="assets/profile-banner.svg" alt="Bobby Devarapu · Backend Engineer · bobbydevarapu01@gmail.com" /></a>
 </p>
 
 <p align="center">
@@ -38,6 +38,11 @@ Built three REST endpoints to create, retrieve, and list webhook events during m
 
 ## Internships
 
+![Java, Generative AI, and AWS internships with dates and outcomes](assets/internships.svg)
+
+<details>
+<summary>Internships details</summary>
+
 ### Java Developer Intern · Maincrafts Technology
 *Sep 2026 – Present · Remote*
 
@@ -53,6 +58,8 @@ Built Python pipelines on IBM Cloud that processed 50,000+ records. Dataset vali
 
 Managed AWS infrastructure for 5+ test applications, configured CloudWatch monitoring, and cut manual Linux setup effort by 25% with Python and Bash automation.
 
+</details>
+
 ## Toolkit
 
 **Backend**  
@@ -66,15 +73,29 @@ Managed AWS infrastructure for 5+ test applications, configured CloudWatch monit
 
 ## Education
 
+![B.Tech. in Computer Science and Engineering, 2022–2026, CGPA 8.0 out of 10](assets/education.svg)
+
+<details>
+<summary>Education details</summary>
+
 **B.Tech. in Computer Science and Engineering**  
 Aditya College of Engineering and Technology · 2022–2026 · CGPA 8.0/10
 
+</details>
+
 ## Certifications
+
+![AWS Developer Associate, RHCSA, Pearson IT Specialist Java, and Cisco Introduction to Networks](assets/certifications.svg)
+
+<details>
+<summary>Certifications details</summary>
 
 - **AWS Certified Developer – Associate** · Amazon Web Services
 - **Red Hat Certified System Administrator (RHCSA)** · Red Hat
 - **IT Specialist – Java** · Pearson
 - **CCNA v7 – Introduction to Networks** · Cisco
+
+</details>
 
 ## Competitive programming
 
