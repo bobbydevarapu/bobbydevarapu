@@ -42,26 +42,11 @@
 
 ## Internships
 
-### Java Developer Intern · Maincrafts Technology
-
-*Sep 2026 – Present · Remote*
-
-- Built three Spring Boot REST endpoints to create, retrieve, and list webhook events.
-- Stored webhook events in MySQL using Spring Data JPA.
-
-### Generative AI Intern · SmartBridge Educational Services
-
-*May – Jul 2025 · Remote*
-
-- Built Python pipelines on IBM Cloud to process **50,000+ records**.
-- Improved baseline model performance by **18%** through dataset validation and preprocessing.
-
-### AWS Development Intern · Technical Hub
-
-*Jun 2024 – Jun 2025 · Surampalem*
-
-- Managed AWS infrastructure and configured CloudWatch monitoring for **5+ test applications**.
-- Reduced manual Linux setup effort by **25%** with Python and Bash automation.
+| Role and dates | Accomplishments |
+| --- | --- |
+| **Java Developer Intern**<br>Maincrafts Technology<br>*Sep 2026 – Present · Remote* | Built three Spring Boot REST endpoints to create, retrieve, and list webhook events.<br>Stored webhook events in MySQL using Spring Data JPA. |
+| **Generative AI Intern**<br>SmartBridge Educational Services<br>*May – Jul 2025 · Remote* | Built Python pipelines on IBM Cloud to process **50,000+ records**.<br>Improved baseline model performance by **18%** through dataset validation and preprocessing. |
+| **AWS Development Intern**<br>Technical Hub<br>*Jun 2024 – Jun 2025 · Surampalem* | Managed AWS infrastructure and configured CloudWatch monitoring for **5+ test applications**.<br>Reduced manual Linux setup effort by **25%** with Python and Bash automation. |
 
 ## Toolkit
 
