@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/bobbydevarapu/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-185B9D?style=for-the-badge" /></a>
 </p>
 
-**Open to entry-level software engineering roles.** I build backend services in Java and Spring Boot, from webhook APIs to runtime feature rollouts, and use AWS to automate document processing.
+**Open to entry-level software engineering roles.**
 
 ## Selected projects
 
