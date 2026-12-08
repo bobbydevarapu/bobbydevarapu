@@ -61,9 +61,12 @@
 
 ## Education
 
-**B.Tech. in Computer Science and Engineering**  
-Aditya College of Engineering and Technology  
-2022–2026 · CGPA 8.0/10
+### 🎓 B.Tech. in Computer Science and Engineering
+
+**Aditya College of Engineering and Technology**
+
+![Class of 2026, studied 2022–2026](https://img.shields.io/badge/2022%E2%80%932026-315475?style=flat-square)
+![CGPA 8.0 out of 10](https://img.shields.io/badge/CGPA-8.0%20%2F%2010-6842C8?style=flat-square)
 
 ## Certifications
 
