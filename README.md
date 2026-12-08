@@ -72,15 +72,6 @@
 
 ![AWS Developer Associate, RHCSA, Pearson IT Specialist Java, and Cisco Introduction to Networks](assets/certifications.svg)
 
-<details>
-<summary>Certifications details</summary>
-
-- **AWS Certified Developer – Associate** · Amazon Web Services
-- **Red Hat Certified System Administrator (RHCSA)** · Red Hat
-- **IT Specialist – Java** · Pearson
-- **CCNA v7 – Introduction to Networks** · Cisco
-
-</details>
 
 ## Competitive programming
 
