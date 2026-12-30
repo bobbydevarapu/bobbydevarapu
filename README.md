@@ -19,13 +19,6 @@
 - **Rollouts:** Built a feature flag engine that uses deterministic hashing to keep users in a consistent rollout group.
 - **Cache consistency:** Stored flag definitions in MySQL and invalidated Redis entries when flags changed.
 
-### [Webhook Event Management ↗](https://github.com/bobbydevarapu/Webhook-Event-Management-Service)
-
-![Java](https://img.shields.io/badge/Java-573F9D?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-276243?style=flat-square&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-276243?style=flat-square&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-315475?style=flat-square&logo=mysql&logoColor=white)
-
-- **REST API:** Built **three endpoints** to create, retrieve, and list webhook events during my Maincrafts internship.
-- **Persistence:** Stored event records in MySQL through Spring Data JPA.
-
 ### [Assignment Integrity Analyzer ↗](https://github.com/bobbydevarapu/Analyzer-101)
 
 ![Python](https://img.shields.io/badge/Python-305786?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-19665C?style=flat-square&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-276243?style=flat-square&logo=mongodb&logoColor=white)
