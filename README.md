@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bobbyd.vercel.app/"><img width="100%" src="GitHub-Banner-Animated.gif" alt="Bobby Devarapu · Software Engineer · Cloud &amp; Backend" /></a>
+  <a href="https://bobbyd.vercel.app/"><img width="100%" src="https://raw.githubusercontent.com/bobbydevarapu/bobbydevarapu/fa55733571c13594fe6ce4646db69520bb3036aa/GitHub-Banner-Animated.gif" alt="Bobby Devarapu · Software Engineer · Cloud &amp; Backend" /></a>
 </p>
 
 <p align="center">
